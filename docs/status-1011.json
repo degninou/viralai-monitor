@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-02T01:30:02+00:00",
+  "generated_utc": "2026-12-02T01:40:02+00:00",
   "study_dir": "/scratch/degninou/viralai-study-1011",
   "job": {
     "id": "21403434",
-    "state": "PENDING",
-    "node": "n234",
-    "elapsed": "0:00",
-    "left": "4-00:00:00",
-    "reason": "(Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions)",
-    "start": "2026-12-02T04:23:29",
+    "state": "RUNNING",
+    "node": "n296",
+    "elapsed": "6:58",
+    "left": "3-23:53:02",
+    "reason": "n296",
+    "start": "2026-12-02T02:33:04",
     "source": "squeue",
     "restart": 0,
     "profile": "full",
@@ -22,41 +22,13 @@
       "viralai_sample_size_calculation_1011.ipynb"
     ],
     "started": "2026-11-16T00:06:45+00:00",
-    "last_log_at": "2026-11-26T06:54:13+00:00",
+    "last_log_at": "2026-12-01T23:36:41+00:00",
     "outcome": null,
     "projection": null,
     "log_file": "slurm-viralai-full-run-21403434.out"
   },
   "memory": {
     "series": [
-      {
-        "t": "2026-11-25T18:54:43+00:00",
-        "mem": 30.8,
-        "peak": 36.1,
-        "oom": "0",
-        "procs": 39
-      },
-      {
-        "t": "2026-11-25T18:55:43+00:00",
-        "mem": 31.5,
-        "peak": 36.1,
-        "oom": "0",
-        "procs": 39
-      },
-      {
-        "t": "2026-11-25T18:56:44+00:00",
-        "mem": 32.0,
-        "peak": 36.1,
-        "oom": "0",
-        "procs": 39
-      },
-      {
-        "t": "2026-11-25T18:57:44+00:00",
-        "mem": 32.1,
-        "peak": 36.1,
-        "oom": "0",
-        "procs": 39
-      },
       {
         "t": "2026-11-25T18:58:44+00:00",
         "mem": 31.4,
@@ -5068,793 +5040,75 @@
         "peak": 36.1,
         "oom": "0",
         "procs": 39
+      },
+      {
+        "t": "2026-12-01T23:36:41+00:00",
+        "mem": 0.5,
+        "peak": 1.1,
+        "oom": "0",
+        "procs": 5
+      },
+      {
+        "t": "2026-12-01T23:37:41+00:00",
+        "mem": 1.3,
+        "peak": 1.3,
+        "oom": "0",
+        "procs": 9
+      },
+      {
+        "t": "2026-12-01T23:38:41+00:00",
+        "mem": 1.6,
+        "peak": 1.7,
+        "oom": "0",
+        "procs": 9
+      },
+      {
+        "t": "2026-12-01T23:39:41+00:00",
+        "mem": 1.6,
+        "peak": 1.7,
+        "oom": "0",
+        "procs": 9
       }
     ],
-    "current_gb": 32.0,
-    "peak_gb": 36.1,
+    "current_gb": 1.6,
+    "peak_gb": 1.7,
     "oom_events": "0",
-    "procs": 39,
+    "procs": 9,
     "limit_gb": 90.0
   },
   "pipeline": {
-    "run_id": "20261122T105833-a43de1",
+    "run_id": "20261202T023745-8e510a",
     "status": null,
     "profile": "full",
-    "started_utc": "2026-11-22T09:58:33+00:00",
-    "models": [
-      {
-        "dev_key": "DEV-LOCO-BFA",
-        "algorithm": "LR",
-        "internal_auc": 0.642789745180053,
-        "auc_lcl": 0.6120586052959028,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BFA",
-        "algorithm": "RF",
-        "internal_auc": 0.6637983034694541,
-        "auc_lcl": 0.6341699801789171,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BFA",
-        "algorithm": "SVM",
-        "internal_auc": 0.6460246310821338,
-        "auc_lcl": 0.6168976098323482,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BFA",
-        "algorithm": "NB",
-        "internal_auc": 0.5954241704548033,
-        "auc_lcl": 0.5627694747948928,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BFA",
-        "algorithm": "GBM",
-        "internal_auc": 0.6535566253942562,
-        "auc_lcl": 0.6239124971002158,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BFA",
-        "algorithm": "XGBoost",
-        "internal_auc": 0.6574008592325903,
-        "auc_lcl": 0.6274120237647183,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BFA",
-        "algorithm": "LightGBM",
-        "internal_auc": 0.670080401782,
-        "auc_lcl": 0.6410418689505085,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BFA",
-        "algorithm": "MLP",
-        "internal_auc": 0.6588559197041094,
-        "auc_lcl": 0.628429879868156,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BFA",
-        "algorithm": "TabNet",
-        "internal_auc": 0.624671453207373,
-        "auc_lcl": 0.5931863608023451,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-CIV",
-        "algorithm": "LR",
-        "internal_auc": 0.6477363714775236,
-        "auc_lcl": 0.6159200920331817,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-CIV",
-        "algorithm": "RF",
-        "internal_auc": 0.6638343989653933,
-        "auc_lcl": 0.6330760777175389,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-CIV",
-        "algorithm": "SVM",
-        "internal_auc": 0.6492700500351302,
-        "auc_lcl": 0.6185095009015726,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-CIV",
-        "algorithm": "NB",
-        "internal_auc": 0.62184828256788,
-        "auc_lcl": 0.5879669795018222,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-CIV",
-        "algorithm": "GBM",
-        "internal_auc": 0.6464292530127161,
-        "auc_lcl": 0.6147058508498296,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-CIV",
-        "algorithm": "XGBoost",
-        "internal_auc": 0.6535970812663057,
-        "auc_lcl": 0.622696227061504,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-CIV",
-        "algorithm": "LightGBM",
-        "internal_auc": 0.6596406383770408,
-        "auc_lcl": 0.6288141975494284,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-CIV",
-        "algorithm": "MLP",
-        "internal_auc": 0.6410056709323934,
-        "auc_lcl": 0.6096204259011715,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-CIV",
-        "algorithm": "TabNet",
-        "internal_auc": 0.6261550566613465,
-        "auc_lcl": 0.5950296058919375,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-NGA",
-        "algorithm": "LR",
-        "internal_auc": 0.5818366562311199,
-        "auc_lcl": 0.5308936014413483,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-NGA",
-        "algorithm": "RF",
-        "internal_auc": 0.5774729499642994,
-        "auc_lcl": 0.5258609954921449,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-NGA",
-        "algorithm": "SVM",
-        "internal_auc": 0.5664057779974735,
-        "auc_lcl": 0.515850304265107,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-NGA",
-        "algorithm": "NB",
-        "internal_auc": 0.5298813643104301,
-        "auc_lcl": 0.4763129679772389,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-NGA",
-        "algorithm": "GBM",
-        "internal_auc": 0.5792442467182951,
-        "auc_lcl": 0.5327259018139989,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-NGA",
-        "algorithm": "XGBoost",
-        "internal_auc": 0.5866617235129346,
-        "auc_lcl": 0.535924915594512,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-NGA",
-        "algorithm": "LightGBM",
-        "internal_auc": 0.5898253419014665,
-        "auc_lcl": 0.539718790377246,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-NGA",
-        "algorithm": "MLP",
-        "internal_auc": 0.5562173889163509,
-        "auc_lcl": 0.5024076493973495,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-NGA",
-        "algorithm": "TabNet",
-        "internal_auc": 0.5653237765694513,
-        "auc_lcl": 0.5135711815186715,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-TGO",
-        "algorithm": "LR",
-        "internal_auc": 0.6401345660327696,
-        "auc_lcl": 0.6083768121776761,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-TGO",
-        "algorithm": "RF",
-        "internal_auc": 0.6455272042559007,
-        "auc_lcl": 0.6142607105811406,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-TGO",
-        "algorithm": "SVM",
-        "internal_auc": 0.6457948431117477,
-        "auc_lcl": 0.6153839718973421,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-TGO",
-        "algorithm": "NB",
-        "internal_auc": 0.597880528039441,
-        "auc_lcl": 0.563487140735717,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-TGO",
-        "algorithm": "GBM",
-        "internal_auc": 0.6320155546894377,
-        "auc_lcl": 0.5995239920310017,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-TGO",
-        "algorithm": "XGBoost",
-        "internal_auc": 0.635505615986961,
-        "auc_lcl": 0.603824834249514,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-TGO",
-        "algorithm": "LightGBM",
-        "internal_auc": 0.6484028983453212,
-        "auc_lcl": 0.6174013787898096,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-TGO",
-        "algorithm": "MLP",
-        "internal_auc": 0.6388868501374259,
-        "auc_lcl": 0.6077408153833531,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-TGO",
-        "algorithm": "TabNet",
-        "internal_auc": 0.6260547375241065,
-        "auc_lcl": 0.5934208878185242,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BEN",
-        "algorithm": "LR",
-        "internal_auc": 0.6319626200976459,
-        "auc_lcl": 0.6017741636304564,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BEN",
-        "algorithm": "RF",
-        "internal_auc": 0.6494209306057404,
-        "auc_lcl": 0.6206774535079836,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BEN",
-        "algorithm": "SVM",
-        "internal_auc": 0.627938922427388,
-        "auc_lcl": 0.598556385817037,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BEN",
-        "algorithm": "NB",
-        "internal_auc": 0.5804721089414069,
-        "auc_lcl": 0.5465779297127809,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BEN",
-        "algorithm": "GBM",
-        "internal_auc": 0.6171395871721235,
-        "auc_lcl": 0.587094743446379,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BEN",
-        "algorithm": "XGBoost",
-        "internal_auc": 0.6274146336064984,
-        "auc_lcl": 0.5975995763853607,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BEN",
-        "algorithm": "LightGBM",
-        "internal_auc": 0.6342197826115025,
-        "auc_lcl": 0.605292849740584,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BEN",
-        "algorithm": "MLP",
-        "internal_auc": 0.6326017267869626,
-        "auc_lcl": 0.6028171256379299,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-LOCO-BEN",
-        "algorithm": "TabNet",
-        "internal_auc": 0.6068617740421238,
-        "auc_lcl": 0.577049349824566,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-POST",
-        "algorithm": "LR",
-        "internal_auc": 0.6112246742406924,
-        "auc_lcl": 0.5771386736154154,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-POST",
-        "algorithm": "RF",
-        "internal_auc": 0.6112638823172903,
-        "auc_lcl": 0.5772978192520956,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-POST",
-        "algorithm": "SVM",
-        "internal_auc": 0.6174248666925396,
-        "auc_lcl": 0.5842111134582325,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-POST",
-        "algorithm": "NB",
-        "internal_auc": 0.5466802056363936,
-        "auc_lcl": 0.5091717480348801,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-POST",
-        "algorithm": "GBM",
-        "internal_auc": 0.6011847484569296,
-        "auc_lcl": 0.5674848800607746,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-POST",
-        "algorithm": "XGBoost",
-        "internal_auc": 0.6031777149267141,
-        "auc_lcl": 0.5692896458251272,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-POST",
-        "algorithm": "LightGBM",
-        "internal_auc": 0.6100125465845113,
-        "auc_lcl": 0.5767426934717131,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-POST",
-        "algorithm": "MLP",
-        "internal_auc": 0.6124368018968734,
-        "auc_lcl": 0.5784186817581624,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-POST",
-        "algorithm": "TabNet",
-        "internal_auc": 0.5759786070101383,
-        "auc_lcl": 0.5422329437355604,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-EARLY",
-        "algorithm": "LR",
-        "internal_auc": 0.6301614607295283,
-        "auc_lcl": 0.5947546118854499,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-EARLY",
-        "algorithm": "RF",
-        "internal_auc": 0.6294795396396183,
-        "auc_lcl": 0.5952352878831627,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-EARLY",
-        "algorithm": "SVM",
-        "internal_auc": 0.6121387409372687,
-        "auc_lcl": 0.576346017517196,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-EARLY",
-        "algorithm": "NB",
-        "internal_auc": 0.6006424605895071,
-        "auc_lcl": 0.5635140807944838,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-EARLY",
-        "algorithm": "GBM",
-        "internal_auc": 0.6289658257518862,
-        "auc_lcl": 0.5946491119907518,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-EARLY",
-        "algorithm": "XGBoost",
-        "internal_auc": 0.6325745521596896,
-        "auc_lcl": 0.5982061127996454,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-EARLY",
-        "algorithm": "LightGBM",
-        "internal_auc": 0.6361832785674929,
-        "auc_lcl": 0.6020799872581061,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-EARLY",
-        "algorithm": "MLP",
-        "internal_auc": 0.6279902239792551,
-        "auc_lcl": 0.5925645904595025,
-        "floor_met": false,
-        "source": "F0"
-      },
-      {
-        "dev_key": "DEV-EARLY",
-        "algorithm": "TabNet",
-        "internal_auc": 0.6007233818921764,
-        "auc_lcl": 0.565576600622104,
-        "floor_met": false,
-        "source": "F0"
-      }
-    ],
+    "started_utc": "2026-12-02T01:37:45+00:00",
+    "models": [],
     "stages": [
-      {
-        "stage": "training_run",
-        "label": "Training runs",
-        "n": 33,
-        "seconds": 331100.413,
-        "last": "2026-11-26T06:01:12+00:00"
-      },
-      {
-        "stage": "tune_outer_fold",
-        "label": "Outer folds",
-        "n": 1857,
-        "seconds": 291041.1240000001,
-        "last": "2026-11-26T08:34:22+00:00"
-      },
-      {
-        "stage": "sensitivity_S3_alt_outcomes",
-        "label": "sensitivity S3 alt outcomes",
-        "n": 1,
-        "seconds": 127668.773,
-        "last": "2026-11-24T02:15:03+00:00"
-      },
-      {
-        "stage": "nested_cv",
-        "label": "Nested cross-validation",
-        "n": 33,
-        "seconds": 115757.74,
-        "last": "2026-11-25T21:30:56+00:00"
-      },
-      {
-        "stage": "sensitivity_S1_no_smotenc",
-        "label": "sensitivity S1 no smotenc",
-        "n": 1,
-        "seconds": 8371.445,
-        "last": "2026-11-22T14:47:15+00:00"
-      },
-      {
-        "stage": "fit_final",
-        "label": "Final fits",
-        "n": 297,
-        "seconds": 2978.5379999999996,
-        "last": "2026-11-26T06:01:12+00:00"
-      },
-      {
-        "stage": "estimate_compute",
-        "label": "Compute projection",
-        "n": 1,
-        "seconds": 215.78,
-        "last": "2026-11-22T10:02:21+00:00"
-      },
-      {
-        "stage": "gates_and_shift",
-        "label": "Gates and shift diagnostics",
-        "n": 4,
-        "seconds": 11.636,
-        "last": "2026-11-24T02:14:59+00:00"
-      },
       {
         "stage": "eda",
         "label": "Exploratory analysis",
         "n": 1,
-        "seconds": 4.33,
-        "last": "2026-11-22T09:58:38+00:00"
-      },
-      {
-        "stage": "inference",
-        "label": "Comparative inference",
-        "n": 1,
-        "seconds": 2.652,
-        "last": "2026-11-22T12:27:43+00:00"
+        "seconds": 4.334,
+        "last": "2026-12-02T01:37:50+00:00"
       },
       {
         "stage": "import",
         "label": "Import and contract checks",
         "n": 1,
-        "seconds": 0.621,
-        "last": "2026-11-22T09:58:34+00:00"
-      },
-      {
-        "stage": "external_evaluation",
-        "label": "External evaluation",
-        "n": 4,
-        "seconds": 0.098,
-        "last": "2026-11-24T02:14:59+00:00"
+        "seconds": 0.673,
+        "last": "2026-12-02T01:37:46+00:00"
       }
     ],
-    "gates": [
-      {
-        "scenario": "01",
-        "key": "LOCO-BFA",
-        "n": 911,
-        "events": 75,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:25+00:00"
-      },
-      {
-        "scenario": "02",
-        "key": "LOCO-CIV",
-        "n": 1604,
-        "events": 183,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:26+00:00"
-      },
-      {
-        "scenario": "03",
-        "key": "LOCO-NGA",
-        "n": 10141,
-        "events": 857,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:26+00:00"
-      },
-      {
-        "scenario": "04",
-        "key": "LOCO-TGO",
-        "n": 3476,
-        "events": 218,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:27+00:00"
-      },
-      {
-        "scenario": "05",
-        "key": "LOCO-BEN",
-        "n": 722,
-        "events": 60,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:28+00:00"
-      },
-      {
-        "scenario": "06",
-        "key": "POST-ALL",
-        "n": 3371,
-        "events": 279,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:28+00:00"
-      },
-      {
-        "scenario": "07",
-        "key": "POST-BEN",
-        "n": 144,
-        "events": 12,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:29+00:00"
-      },
-      {
-        "scenario": "08",
-        "key": "POST-BFA",
-        "n": 182,
-        "events": 15,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:30+00:00"
-      },
-      {
-        "scenario": "09",
-        "key": "POST-CIV",
-        "n": 321,
-        "events": 37,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:30+00:00"
-      },
-      {
-        "scenario": "10",
-        "key": "POST-NGA",
-        "n": 2028,
-        "events": 171,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:31+00:00"
-      },
-      {
-        "scenario": "11",
-        "key": "POST-TGO",
-        "n": 696,
-        "events": 44,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:32+00:00"
-      },
-      {
-        "scenario": "12",
-        "key": "POFP",
-        "n": 5668,
-        "events": 434,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:32+00:00"
-      },
-      {
-        "scenario": "13",
-        "key": "POCP-BEN",
-        "n": 245,
-        "events": 24,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:33+00:00"
-      },
-      {
-        "scenario": "14",
-        "key": "POCP-BFA",
-        "n": 297,
-        "events": 26,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:34+00:00"
-      },
-      {
-        "scenario": "15",
-        "key": "POCP-CIV",
-        "n": 384,
-        "events": 38,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:34+00:00"
-      },
-      {
-        "scenario": "16",
-        "key": "POCP-NGA",
-        "n": 4105,
-        "events": 289,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:35+00:00"
-      },
-      {
-        "scenario": "17",
-        "key": "POCP-TGO",
-        "n": 637,
-        "events": 57,
-        "route": "below_floor",
-        "g0a": false,
-        "g0b": false,
-        "sealed": "2026-11-22T12:27:36+00:00"
-      }
-    ],
+    "gates": [],
     "tags": [],
     "acceptance": [],
     "progress": {
-      "folds_done": 1857,
+      "folds_done": 0,
       "folds_total": 630,
-      "training_runs_done": 33,
+      "training_runs_done": 0,
       "training_runs_total": 7,
-      "gates_sealed": 17,
+      "gates_sealed": 0,
       "gates_total": 17,
-      "sensitivity_done": 2,
+      "sensitivity_done": 0,
       "sensitivity_total": 4,
       "report_written": false,
       "deposit_written": false
@@ -5883,22 +5137,8 @@
         "S6_widths_delta"
       ]
     },
-    "sensitivity": [
-      "S1_no_smotenc",
-      "S3_alt_outcomes"
-    ],
-    "compute": {
-      "profile": "full",
-      "probe_training_run": "DEV-POST",
-      "probe_rows": 9707,
-      "fold_preparation_seconds": 2.5,
-      "fold_preparations": 3108,
-      "sensitivity_refits": 3,
-      "parallel_workers": 28,
-      "cpu_hours_total": 1526.8,
-      "wall_clock_hours_estimate": 56.6,
-      "wall_clock_hours_unrounded": 56.59346652871457
-    }
+    "sensitivity": [],
+    "compute": null
   },
   "events": [
     {
@@ -5923,20 +5163,6 @@
     }
   ],
   "log_tail": [
-    "  all packages import (tensorflow + torch in one process OK)",
-    "[2026-11-16 03:08:57] pre-flight: kernel 'viralai' bound to /scratch/degninou/viralai-study-1011/envs/viralai/bin/python",
-    "[2026-11-16 03:08:59] pipeline notebook: /scratch/degninou/viralai-study-1011/viralai_pipeline_implementation_1011.ipynb",
-    "[2026-11-16 03:08:59] upstream: viralai_data_cleaning_1011.ipynb",
-    "[2026-11-16 03:10:42] upstream: viralai_sample_size_calculation_1011.ipynb",
-    "[2026-11-16 03:11:39] pre-flight: all pipeline inputs present",
-    "[2026-11-16 03:11:39] pipeline attempt 1/3: VIRALAI_N_JOBS=28 -> /scratch/degninou/viralai-study-1011/job_runs/21403434/executed_pipeline_r0_a1.ipynb",
-    "[2026-11-16 03:11:39] memory before: mem=0.5G peak=3.7G oom_events=0",
-    "[2026-11-17 10:05:55] ==================================================================",
-    "[2026-11-17 10:05:55] job 21403434 (viralai-full-run) restart #1 on n186",
-    "[2026-11-17 10:05:55] cpus=32 mem_per_node=92160MB profile=full",
-    "[2026-11-17 10:05:55] ==================================================================",
-    "[2026-11-17 10:05:56] python: /scratch/degninou/viralai-study-1011/envs/viralai/bin/python 3.11.3",
-    "[2026-11-17 10:05:56] worker pool: VIRALAI_N_JOBS=28 (cpus=32, mem=90G)",
     "[2026-11-17 10:05:56] pre-flight: packages",
     "  all packages import (tensorflow + torch in one process OK)",
     "[2026-11-17 10:08:00] pre-flight: kernel 'viralai' bound to /scratch/degninou/viralai-study-1011/envs/viralai/bin/python",
@@ -5962,7 +5188,21 @@
     "[2026-11-22 10:57:37] pipeline attempt 1/3: VIRALAI_N_JOBS=28 -> /scratch/degninou/viralai-study-1011/job_runs/21403434/executed_pipeline_r2_a1.ipynb",
     "[2026-11-22 10:57:37] memory before: mem=0.5G peak=1.1G oom_events=0",
     "[2026-11-26 09:54:13] walltime warning received (USR1): checkpoints are on disk",
-    "[2026-11-26 09:54:13] requeueing job 21403434; the next start resumes from /scratch/degninou/viralai-study-1011/artifacts/_resume_cache"
+    "[2026-11-26 09:54:13] requeueing job 21403434; the next start resumes from /scratch/degninou/viralai-study-1011/artifacts/_resume_cache",
+    "[2026-12-02 02:33:07] ==================================================================",
+    "[2026-12-02 02:33:07] job 21403434 (viralai-full-run) restart #3 on n296",
+    "[2026-12-02 02:33:07] cpus=32 mem_per_node=92160MB profile=full",
+    "[2026-12-02 02:33:07] ==================================================================",
+    "[2026-12-02 02:33:07] python: /scratch/degninou/viralai-study-1011/envs/viralai/bin/python 3.11.3",
+    "[2026-12-02 02:33:07] worker pool: VIRALAI_N_JOBS=28 (cpus=32, mem=90G)",
+    "[2026-12-02 02:33:07] pre-flight: packages",
+    "  all packages import (tensorflow + torch in one process OK)",
+    "[2026-12-02 02:36:39] pre-flight: kernel 'viralai' bound to /scratch/degninou/viralai-study-1011/envs/viralai/bin/python",
+    "[2026-12-02 02:36:41] pipeline notebook: /scratch/degninou/viralai-study-1011/viralai_pipeline_implementation_1011.ipynb",
+    "[2026-12-02 02:36:41] upstream: skipped (RUN_UPSTREAM=1, marker present)",
+    "[2026-12-02 02:36:41] pre-flight: all pipeline inputs present",
+    "[2026-12-02 02:36:41] pipeline attempt 1/3: VIRALAI_N_JOBS=28 -> /scratch/degninou/viralai-study-1011/job_runs/21403434/executed_pipeline_r3_a1.ipynb",
+    "[2026-12-02 02:36:41] memory before: mem=0.5G peak=1.1G oom_events=0"
   ],
   "history": [
     {
@@ -5971,9 +5211,9 @@
       "node": "n234",
       "profile": "full",
       "started": "2026-11-16T00:06:45+00:00",
-      "last_seen": "2026-11-26T06:54:13+00:00",
+      "last_seen": "2026-12-01T23:36:41+00:00",
       "outcome": null,
-      "state": "PENDING",
+      "state": "RUNNING",
       "attempt": 1
     }
   ],
