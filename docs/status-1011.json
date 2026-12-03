@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-03T03:30:24+00:00",
+  "generated_utc": "2026-12-03T03:40:02+00:00",
   "study_dir": "/scratch/degninou/viralai-study-1011",
   "job": {
     "id": "21403434",
     "state": "RUNNING",
     "node": "n296",
-    "elapsed": "1-01:57:20",
+    "elapsed": "1-02:06:58",
     "left": "",
     "reason": "exit 0:0",
     "start": "",
