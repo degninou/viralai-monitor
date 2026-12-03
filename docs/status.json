@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-03T04:00:07+00:00",
+  "generated_utc": "2026-12-03T04:10:06+00:00",
   "studies": [
     {
-      "generated_utc": "2026-12-03T04:00:06+00:00",
+      "generated_utc": "2026-12-03T04:10:04+00:00",
       "study_dir": "/scratch/degninou/viralai-study-1011",
       "job": {
         "id": "21403434",
-        "state": "RUNNING",
+        "state": "COMPLETED",
         "node": "n296",
-        "elapsed": "1-02:27:02",
+        "elapsed": "1-01:55:53",
         "left": "",
         "reason": "exit 0:0",
         "start": "",
@@ -6128,7 +6128,7 @@
           "started": "2026-11-16T00:06:45+00:00",
           "last_seen": "2026-12-03T01:28:34+00:00",
           "outcome": "success",
-          "state": "RUNNING",
+          "state": "COMPLETED",
           "attempt": 1
         }
       ],
@@ -6136,7 +6136,7 @@
       "title": "viralai-study-1011"
     },
     {
-      "generated_utc": "2026-12-03T04:00:06+00:00",
+      "generated_utc": "2026-12-03T04:10:06+00:00",
       "study_dir": "/scratch/degninou/viralai-study-2710",
       "job": {
         "id": "21045118",
