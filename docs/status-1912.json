@@ -1,12 +1,12 @@
 {
-  "generated_utc": "2026-12-25T22:20:02+00:00",
+  "generated_utc": "2026-12-25T22:30:01+00:00",
   "study_dir": "/scratch/degninou/viralai-study-1912",
   "job": {
     "id": "21917048",
     "state": "RUNNING",
     "node": "n147",
-    "elapsed": "4:06:44",
-    "left": "3-19:53:16",
+    "elapsed": "4:16:43",
+    "left": "3-19:43:17",
     "reason": "n147",
     "start": "2026-12-25T19:13:18",
     "source": "squeue",
@@ -1736,9 +1736,79 @@
         "peak": 31.0,
         "oom": "0",
         "procs": 39
+      },
+      {
+        "t": "2026-12-25T20:20:17+00:00",
+        "mem": 22.1,
+        "peak": 31.0,
+        "oom": "0",
+        "procs": 33
+      },
+      {
+        "t": "2026-12-25T20:21:17+00:00",
+        "mem": 21.3,
+        "peak": 31.0,
+        "oom": "0",
+        "procs": 32
+      },
+      {
+        "t": "2026-12-25T20:22:17+00:00",
+        "mem": 21.3,
+        "peak": 31.0,
+        "oom": "0",
+        "procs": 32
+      },
+      {
+        "t": "2026-12-25T20:23:17+00:00",
+        "mem": 25.9,
+        "peak": 31.0,
+        "oom": "0",
+        "procs": 39
+      },
+      {
+        "t": "2026-12-25T20:24:17+00:00",
+        "mem": 25.9,
+        "peak": 31.0,
+        "oom": "0",
+        "procs": 39
+      },
+      {
+        "t": "2026-12-25T20:25:17+00:00",
+        "mem": 25.9,
+        "peak": 31.0,
+        "oom": "0",
+        "procs": 39
+      },
+      {
+        "t": "2026-12-25T20:26:17+00:00",
+        "mem": 26.0,
+        "peak": 31.0,
+        "oom": "0",
+        "procs": 39
+      },
+      {
+        "t": "2026-12-25T20:27:17+00:00",
+        "mem": 26.0,
+        "peak": 31.0,
+        "oom": "0",
+        "procs": 39
+      },
+      {
+        "t": "2026-12-25T20:28:17+00:00",
+        "mem": 26.0,
+        "peak": 31.0,
+        "oom": "0",
+        "procs": 39
+      },
+      {
+        "t": "2026-12-25T20:29:17+00:00",
+        "mem": 26.0,
+        "peak": 31.0,
+        "oom": "0",
+        "procs": 39
       }
     ],
-    "current_gb": 28.0,
+    "current_gb": 26.0,
     "peak_gb": 31.0,
     "oom_events": "0",
     "procs": 39,
@@ -1752,11 +1822,18 @@
     "models": [],
     "stages": [
       {
+        "stage": "nested_cv",
+        "label": "Nested cross-validation",
+        "n": 1,
+        "seconds": 14299.499,
+        "last": "2026-12-25T22:21:01+00:00"
+      },
+      {
         "stage": "tune_outer_fold",
         "label": "Outer folds",
-        "n": 81,
-        "seconds": 10806.820999999996,
-        "last": "2026-12-25T21:57:23+00:00"
+        "n": 94,
+        "seconds": 12030.869999999995,
+        "last": "2026-12-25T22:29:45+00:00"
       },
       {
         "stage": "estimate_compute",
@@ -1784,7 +1861,7 @@
     "tags": [],
     "acceptance": [],
     "progress": {
-      "folds_done": 81,
+      "folds_done": 94,
       "folds_total": 630,
       "training_runs_done": 0,
       "training_runs_total": 7,
