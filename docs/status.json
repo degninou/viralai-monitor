@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-25T19:00:07+00:00",
+  "generated_utc": "2026-12-25T19:10:04+00:00",
   "studies": [
     {
-      "generated_utc": "2026-12-25T19:00:07+00:00",
+      "generated_utc": "2026-12-25T19:10:03+00:00",
       "study_dir": "/scratch/degninou/viralai-study-1912",
       "job": {
         "id": "21917048",
         "state": "RUNNING",
         "node": "n147",
-        "elapsed": "46:49",
-        "left": "3-23:13:11",
+        "elapsed": "56:45",
+        "left": "3-23:03:15",
         "reason": "n147",
         "start": "2026-12-25T19:13:18",
         "source": "squeue",
@@ -339,12 +339,82 @@
             "peak": 27.7,
             "oom": "0",
             "procs": 39
+          },
+          {
+            "t": "2026-12-25T17:00:09+00:00",
+            "mem": 26.7,
+            "peak": 27.7,
+            "oom": "0",
+            "procs": 39
+          },
+          {
+            "t": "2026-12-25T17:01:09+00:00",
+            "mem": 26.6,
+            "peak": 27.7,
+            "oom": "0",
+            "procs": 39
+          },
+          {
+            "t": "2026-12-25T17:02:09+00:00",
+            "mem": 26.4,
+            "peak": 27.7,
+            "oom": "0",
+            "procs": 39
+          },
+          {
+            "t": "2026-12-25T17:03:09+00:00",
+            "mem": 27.2,
+            "peak": 27.7,
+            "oom": "0",
+            "procs": 39
+          },
+          {
+            "t": "2026-12-25T17:04:09+00:00",
+            "mem": 25.7,
+            "peak": 27.7,
+            "oom": "0",
+            "procs": 39
+          },
+          {
+            "t": "2026-12-25T17:05:09+00:00",
+            "mem": 26.8,
+            "peak": 27.7,
+            "oom": "0",
+            "procs": 39
+          },
+          {
+            "t": "2026-12-25T17:06:09+00:00",
+            "mem": 27.2,
+            "peak": 27.7,
+            "oom": "0",
+            "procs": 39
+          },
+          {
+            "t": "2026-12-25T17:07:09+00:00",
+            "mem": 27.4,
+            "peak": 27.7,
+            "oom": "0",
+            "procs": 39
+          },
+          {
+            "t": "2026-12-25T17:08:09+00:00",
+            "mem": 27.8,
+            "peak": 27.8,
+            "oom": "0",
+            "procs": 39
+          },
+          {
+            "t": "2026-12-25T17:09:09+00:00",
+            "mem": 20.3,
+            "peak": 27.9,
+            "oom": "0",
+            "procs": 32
           }
         ],
-        "current_gb": 26.5,
-        "peak_gb": 27.7,
+        "current_gb": 20.3,
+        "peak_gb": 27.9,
         "oom_events": "0",
-        "procs": 39,
+        "procs": 32,
         "limit_gb": 90.0
       },
       "pipeline": {
@@ -357,9 +427,9 @@
           {
             "stage": "tune_outer_fold",
             "label": "Outer folds",
-            "n": 9,
-            "seconds": 1196.28,
-            "last": "2026-12-25T18:46:24+00:00"
+            "n": 18,
+            "seconds": 2351.245,
+            "last": "2026-12-25T19:09:40+00:00"
           },
           {
             "stage": "estimate_compute",
@@ -387,7 +457,7 @@
         "tags": [],
         "acceptance": [],
         "progress": {
-          "folds_done": 9,
+          "folds_done": 18,
           "folds_total": 630,
           "training_runs_done": 0,
           "training_runs_total": 7,
@@ -471,7 +541,7 @@
       "title": "viralai-study-1912"
     },
     {
-      "generated_utc": "2026-12-25T19:00:05+00:00",
+      "generated_utc": "2026-12-25T19:10:03+00:00",
       "study_dir": "/scratch/degninou/viralai-study-1011",
       "job": {
         "id": "21403434",
@@ -6605,7 +6675,7 @@
       "title": "viralai-study-1011"
     },
     {
-      "generated_utc": "2026-12-25T19:00:07+00:00",
+      "generated_utc": "2026-12-25T19:10:04+00:00",
       "study_dir": "/scratch/degninou/viralai-study-2710",
       "job": {
         "id": "21045118",
