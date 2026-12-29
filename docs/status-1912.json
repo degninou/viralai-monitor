@@ -1,14 +1,14 @@
 {
-  "generated_utc": "2026-12-29T17:10:04+00:00",
+  "generated_utc": "2026-12-29T17:20:02+00:00",
   "study_dir": "/scratch/degninou/viralai-study-1912",
   "job": {
     "id": "21917048",
-    "state": "RUNNING",
+    "state": "PENDING",
     "node": "n147",
-    "elapsed": "3-22:56:46",
-    "left": "1:03:14",
-    "reason": "n147",
-    "start": "2026-12-25T19:13:18",
+    "elapsed": "0:00",
+    "left": "4-00:00:00",
+    "reason": "(Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions)",
+    "start": "2026-12-31T02:46:52",
     "source": "squeue",
     "restart": 0,
     "profile": "full",
@@ -22,34 +22,13 @@
       "viralai_sample_size_calculation_1912.ipynb"
     ],
     "started": "2026-12-25T16:13:22+00:00",
-    "last_log_at": "2026-12-25T16:19:01+00:00",
+    "last_log_at": "2026-12-29T15:12:52+00:00",
     "outcome": null,
     "projection": null,
     "log_file": "slurm-viralai-full-run-21917048.out"
   },
   "memory": {
     "series": [
-      {
-        "t": "2026-12-29T03:10:07+00:00",
-        "mem": 30.6,
-        "peak": 33.5,
-        "oom": "0",
-        "procs": 39
-      },
-      {
-        "t": "2026-12-29T03:11:07+00:00",
-        "mem": 30.9,
-        "peak": 33.5,
-        "oom": "0",
-        "procs": 39
-      },
-      {
-        "t": "2026-12-29T03:12:07+00:00",
-        "mem": 31.4,
-        "peak": 33.5,
-        "oom": "0",
-        "procs": 39
-      },
       {
         "t": "2026-12-29T03:13:07+00:00",
         "mem": 31.5,
@@ -5068,9 +5047,30 @@
         "peak": 33.5,
         "oom": "0",
         "procs": 39
+      },
+      {
+        "t": "2026-12-29T15:10:34+00:00",
+        "mem": 32.3,
+        "peak": 33.5,
+        "oom": "0",
+        "procs": 39
+      },
+      {
+        "t": "2026-12-29T15:11:34+00:00",
+        "mem": 32.4,
+        "peak": 33.5,
+        "oom": "0",
+        "procs": 39
+      },
+      {
+        "t": "2026-12-29T15:12:34+00:00",
+        "mem": 31.9,
+        "peak": 33.5,
+        "oom": "0",
+        "procs": 39
       }
     ],
-    "current_gb": 32.3,
+    "current_gb": 31.9,
     "peak_gb": 33.5,
     "oom_events": "0",
     "procs": 39,
@@ -5883,7 +5883,18 @@
       "wall_clock_hours_unrounded": 57.90460075388036
     }
   },
-  "events": [],
+  "events": [
+    {
+      "at": "2026-12-29T15:12:52+00:00",
+      "kind": "warn",
+      "text": "walltime warning received (USR1): checkpoints are on disk"
+    },
+    {
+      "at": "2026-12-29T15:12:52+00:00",
+      "kind": "warn",
+      "text": "requeueing job 21917048; the next start resumes from /scratch/degninou/viralai-study-1912/artifacts/_resume_cache"
+    }
+  ],
   "log_tail": [
     "[2026-12-25 19:13:22] ==================================================================",
     "[2026-12-25 19:13:22] job 21917048 (viralai-full-run) restart #0 on n147",
@@ -5899,7 +5910,9 @@
     "[2026-12-25 19:18:02] upstream: viralai_sample_size_calculation_1912.ipynb",
     "[2026-12-25 19:19:01] pre-flight: all pipeline inputs present",
     "[2026-12-25 19:19:01] pipeline attempt 1/3: VIRALAI_N_JOBS=28 -> /scratch/degninou/viralai-study-1912/job_runs/21917048/executed_pipeline_r0_a1.ipynb",
-    "[2026-12-25 19:19:01] memory before: mem=0.6G peak=4.1G oom_events=0"
+    "[2026-12-25 19:19:01] memory before: mem=0.6G peak=4.1G oom_events=0",
+    "[2026-12-29 18:12:52] walltime warning received (USR1): checkpoints are on disk",
+    "[2026-12-29 18:12:52] requeueing job 21917048; the next start resumes from /scratch/degninou/viralai-study-1912/artifacts/_resume_cache"
   ],
   "history": [
     {
@@ -5908,9 +5921,9 @@
       "node": "n147",
       "profile": "full",
       "started": "2026-12-25T16:13:22+00:00",
-      "last_seen": "2026-12-25T16:19:01+00:00",
+      "last_seen": "2026-12-29T15:12:52+00:00",
       "outcome": null,
-      "state": "RUNNING",
+      "state": "PENDING",
       "attempt": 1
     }
   ],
