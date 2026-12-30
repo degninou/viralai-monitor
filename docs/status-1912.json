@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T08:20:02+00:00",
+  "generated_utc": "2026-12-30T08:30:07+00:00",
   "study_dir": "/scratch/degninou/viralai-study-1912",
   "job": {
     "id": "21917048",
@@ -7,8 +7,8 @@
     "node": "n147",
     "elapsed": "0:00",
     "left": "4-00:00:00",
-    "reason": "(Priority)",
-    "start": "2026-12-31T20:17:49",
+    "reason": "(Nodes required for job are DOWN, DRAINED or reserved for jobs in higher priority partitions)",
+    "start": "2026-12-31T19:54:05",
     "source": "squeue",
     "restart": 0,
     "profile": "full",
