@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2027-01-02T01:40:02+00:00",
+  "generated_utc": "2027-01-02T01:50:02+00:00",
   "studies": [
     {
-      "generated_utc": "2027-01-02T01:40:02+00:00",
+      "generated_utc": "2027-01-02T01:50:02+00:00",
       "study_dir": "/scratch/degninou/viralai-study-1912",
       "job": {
         "id": "21917048",
         "state": "RUNNING",
         "node": "n305",
-        "elapsed": "1-04:17:07",
-        "left": "2-19:42:53",
+        "elapsed": "1-04:27:06",
+        "left": "2-19:32:54",
         "reason": "n305",
         "start": "2026-12-31T22:22:55",
         "source": "squeue",
@@ -32,76 +32,6 @@
       },
       "memory": {
         "series": [
-          {
-            "t": "2027-01-01T11:40:11+00:00",
-            "mem": 29.1,
-            "peak": 31.0,
-            "oom": "0",
-            "procs": 39
-          },
-          {
-            "t": "2027-01-01T11:41:11+00:00",
-            "mem": 29.0,
-            "peak": 31.0,
-            "oom": "0",
-            "procs": 39
-          },
-          {
-            "t": "2027-01-01T11:42:11+00:00",
-            "mem": 27.6,
-            "peak": 31.0,
-            "oom": "0",
-            "procs": 39
-          },
-          {
-            "t": "2027-01-01T11:43:11+00:00",
-            "mem": 27.8,
-            "peak": 31.0,
-            "oom": "0",
-            "procs": 39
-          },
-          {
-            "t": "2027-01-01T11:44:11+00:00",
-            "mem": 28.1,
-            "peak": 31.0,
-            "oom": "0",
-            "procs": 39
-          },
-          {
-            "t": "2027-01-01T11:45:11+00:00",
-            "mem": 28.5,
-            "peak": 31.0,
-            "oom": "0",
-            "procs": 39
-          },
-          {
-            "t": "2027-01-01T11:46:12+00:00",
-            "mem": 28.6,
-            "peak": 31.0,
-            "oom": "0",
-            "procs": 39
-          },
-          {
-            "t": "2027-01-01T11:47:12+00:00",
-            "mem": 29.2,
-            "peak": 31.0,
-            "oom": "0",
-            "procs": 39
-          },
-          {
-            "t": "2027-01-01T11:48:12+00:00",
-            "mem": 29.4,
-            "peak": 31.0,
-            "oom": "0",
-            "procs": 39
-          },
-          {
-            "t": "2027-01-01T11:49:12+00:00",
-            "mem": 30.0,
-            "peak": 31.0,
-            "oom": "0",
-            "procs": 39
-          },
           {
             "t": "2027-01-01T11:50:12+00:00",
             "mem": 26.9,
@@ -5071,6 +5001,76 @@
             "peak": 31.4,
             "oom": "0",
             "procs": 11
+          },
+          {
+            "t": "2027-01-01T23:40:38+00:00",
+            "mem": 3.2,
+            "peak": 31.4,
+            "oom": "0",
+            "procs": 11
+          },
+          {
+            "t": "2027-01-01T23:41:38+00:00",
+            "mem": 3.2,
+            "peak": 31.4,
+            "oom": "0",
+            "procs": 11
+          },
+          {
+            "t": "2027-01-01T23:42:38+00:00",
+            "mem": 3.2,
+            "peak": 31.4,
+            "oom": "0",
+            "procs": 11
+          },
+          {
+            "t": "2027-01-01T23:43:38+00:00",
+            "mem": 3.1,
+            "peak": 31.4,
+            "oom": "0",
+            "procs": 11
+          },
+          {
+            "t": "2027-01-01T23:44:38+00:00",
+            "mem": 3.1,
+            "peak": 31.4,
+            "oom": "0",
+            "procs": 11
+          },
+          {
+            "t": "2027-01-01T23:45:38+00:00",
+            "mem": 3.2,
+            "peak": 31.4,
+            "oom": "0",
+            "procs": 11
+          },
+          {
+            "t": "2027-01-01T23:46:38+00:00",
+            "mem": 3.1,
+            "peak": 31.4,
+            "oom": "0",
+            "procs": 11
+          },
+          {
+            "t": "2027-01-01T23:47:38+00:00",
+            "mem": 3.1,
+            "peak": 31.4,
+            "oom": "0",
+            "procs": 11
+          },
+          {
+            "t": "2027-01-01T23:48:38+00:00",
+            "mem": 3.1,
+            "peak": 31.4,
+            "oom": "0",
+            "procs": 11
+          },
+          {
+            "t": "2027-01-01T23:49:39+00:00",
+            "mem": 3.2,
+            "peak": 31.4,
+            "oom": "0",
+            "procs": 11
           }
         ],
         "current_gb": 3.2,
@@ -5088,504 +5088,504 @@
           {
             "dev_key": "DEV-LOCO-BFA",
             "algorithm": "LR",
-            "internal_auc": 0.690438797160027,
-            "auc_lcl": 0.6556224610628162,
-            "floor_met": false,
+            "internal_auc": 0.7014946602344518,
+            "auc_lcl": 0.6654673206857079,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BFA",
             "algorithm": "RF",
-            "internal_auc": 0.6676978755516573,
-            "auc_lcl": 0.6317163601074182,
+            "internal_auc": 0.6718157968558006,
+            "auc_lcl": 0.6352153025749651,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BFA",
             "algorithm": "SVM",
-            "internal_auc": 0.6739809404150912,
-            "auc_lcl": 0.6390330630607878,
+            "internal_auc": 0.5675451697148569,
+            "auc_lcl": 0.5252795228406502,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BFA",
             "algorithm": "NB",
-            "internal_auc": 0.61297762553289,
-            "auc_lcl": 0.5728143312195897,
+            "internal_auc": 0.6383983073950715,
+            "auc_lcl": 0.6002186621122231,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BFA",
             "algorithm": "GBM",
-            "internal_auc": 0.6649825563707769,
-            "auc_lcl": 0.6274578126271391,
+            "internal_auc": 0.6791804457509057,
+            "auc_lcl": 0.6408164380255869,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BFA",
             "algorithm": "XGBoost",
-            "internal_auc": 0.6916132295012662,
-            "auc_lcl": 0.6557884720570496,
+            "internal_auc": 0.6896713169841289,
+            "auc_lcl": 0.6526490353617533,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BFA",
             "algorithm": "LightGBM",
-            "internal_auc": 0.6884050240812956,
-            "auc_lcl": 0.6522161307838752,
+            "internal_auc": 0.6948856385395553,
+            "auc_lcl": 0.6581578583602511,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BFA",
             "algorithm": "MLP",
-            "internal_auc": 0.6809801225597686,
-            "auc_lcl": 0.644266385778208,
-            "floor_met": false,
+            "internal_auc": 0.7095714754189039,
+            "auc_lcl": 0.6739768826914349,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BFA",
             "algorithm": "TabNet",
-            "internal_auc": 0.6536204914243721,
-            "auc_lcl": 0.6132650660341996,
+            "internal_auc": 0.6567358485347746,
+            "auc_lcl": 0.6185701957603327,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-CIV",
             "algorithm": "LR",
-            "internal_auc": 0.6414200324004246,
-            "auc_lcl": 0.6027551084521806,
+            "internal_auc": 0.6914976816937601,
+            "auc_lcl": 0.6535519554049873,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-CIV",
             "algorithm": "RF",
-            "internal_auc": 0.6183185296910787,
-            "auc_lcl": 0.5797377149644892,
+            "internal_auc": 0.6623629964806436,
+            "auc_lcl": 0.6228997527037288,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-CIV",
             "algorithm": "SVM",
-            "internal_auc": 0.6174794704206469,
-            "auc_lcl": 0.57749628847515,
+            "internal_auc": 0.5447159376571141,
+            "auc_lcl": 0.5012154163262521,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-CIV",
             "algorithm": "NB",
-            "internal_auc": 0.5278833584715937,
-            "auc_lcl": 0.48205554038076937,
+            "internal_auc": 0.612249594994693,
+            "auc_lcl": 0.5708165637481678,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-CIV",
             "algorithm": "GBM",
-            "internal_auc": 0.6294106474498631,
-            "auc_lcl": 0.5879982231567776,
+            "internal_auc": 0.6930573710965868,
+            "auc_lcl": 0.6563768658152718,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-CIV",
             "algorithm": "XGBoost",
-            "internal_auc": 0.6456130942405452,
-            "auc_lcl": 0.6074671562734547,
+            "internal_auc": 0.6928395061728395,
+            "auc_lcl": 0.6555620284029995,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-CIV",
             "algorithm": "LightGBM",
-            "internal_auc": 0.6553421596558852,
-            "auc_lcl": 0.6185720194129072,
+            "internal_auc": 0.694774593598123,
+            "auc_lcl": 0.6577418834520368,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-CIV",
             "algorithm": "MLP",
-            "internal_auc": 0.6102072509915647,
-            "auc_lcl": 0.5698800294770996,
+            "internal_auc": 0.6947812971342383,
+            "auc_lcl": 0.6571907814836224,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-CIV",
             "algorithm": "TabNet",
-            "internal_auc": 0.5868398413496453,
-            "auc_lcl": 0.5439453478823761,
+            "internal_auc": 0.6314798055974526,
+            "auc_lcl": 0.5917420900988161,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-NGA",
             "algorithm": "LR",
-            "internal_auc": 0.6267139999024057,
-            "auc_lcl": 0.5653070491911837,
+            "internal_auc": 0.6575659981457083,
+            "auc_lcl": 0.5972272774156029,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-NGA",
             "algorithm": "RF",
-            "internal_auc": 0.6841604450300103,
-            "auc_lcl": 0.6310545070720426,
+            "internal_auc": 0.6826599326599326,
+            "auc_lcl": 0.6292850017562545,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-NGA",
             "algorithm": "SVM",
-            "internal_auc": 0.6315022202703362,
-            "auc_lcl": 0.5713566472456524,
+            "internal_auc": 0.5459791148196945,
+            "auc_lcl": 0.480098987650207,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-NGA",
             "algorithm": "NB",
-            "internal_auc": 0.6323622700434295,
-            "auc_lcl": 0.5678544872658814,
+            "internal_auc": 0.6628604889474454,
+            "auc_lcl": 0.6071352677987796,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-NGA",
             "algorithm": "GBM",
-            "internal_auc": 0.6764687942224175,
-            "auc_lcl": 0.6198736500907626,
+            "internal_auc": 0.6746084028692725,
+            "auc_lcl": 0.6175953879601654,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-NGA",
             "algorithm": "XGBoost",
-            "internal_auc": 0.674559605719026,
-            "auc_lcl": 0.6170510605023471,
+            "internal_auc": 0.6759625237886108,
+            "auc_lcl": 0.6195083254646336,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-NGA",
             "algorithm": "LightGBM",
-            "internal_auc": 0.6456960913482652,
-            "auc_lcl": 0.584386255688317,
+            "internal_auc": 0.6739252427658224,
+            "auc_lcl": 0.6168205760453523,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-NGA",
             "algorithm": "MLP",
-            "internal_auc": 0.6189674523007856,
-            "auc_lcl": 0.5601162683898623,
+            "internal_auc": 0.6679597911481969,
+            "auc_lcl": 0.6086179909109218,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-NGA",
             "algorithm": "TabNet",
-            "internal_auc": 0.645086126970185,
-            "auc_lcl": 0.5809323472824803,
+            "internal_auc": 0.5976430976430976,
+            "auc_lcl": 0.5300065667179821,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-TGO",
             "algorithm": "LR",
-            "internal_auc": 0.6266784521375828,
-            "auc_lcl": 0.5851665835996656,
+            "internal_auc": 0.675857658321883,
+            "auc_lcl": 0.6342225552407836,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-TGO",
             "algorithm": "RF",
-            "internal_auc": 0.6475878883340594,
-            "auc_lcl": 0.6090788349731979,
+            "internal_auc": 0.6783432197236279,
+            "auc_lcl": 0.6389643978466657,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-TGO",
             "algorithm": "SVM",
-            "internal_auc": 0.6215285923344169,
-            "auc_lcl": 0.5821004845918325,
+            "internal_auc": 0.5648452249293431,
+            "auc_lcl": 0.5196372435287865,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-TGO",
             "algorithm": "NB",
-            "internal_auc": 0.5508911715093222,
-            "auc_lcl": 0.5052196422778028,
+            "internal_auc": 0.6510746562105522,
+            "auc_lcl": 0.6116743601510246,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-TGO",
             "algorithm": "GBM",
-            "internal_auc": 0.6523704994582035,
-            "auc_lcl": 0.6118263150877391,
+            "internal_auc": 0.6745813644335713,
+            "auc_lcl": 0.632800860666387,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-TGO",
             "algorithm": "XGBoost",
-            "internal_auc": 0.6492844934481719,
-            "auc_lcl": 0.6080965128615412,
+            "internal_auc": 0.6858948579599405,
+            "auc_lcl": 0.6433835239887042,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-TGO",
             "algorithm": "LightGBM",
-            "internal_auc": 0.6479076599975424,
-            "auc_lcl": 0.6071562226229171,
+            "internal_auc": 0.6846702302355977,
+            "auc_lcl": 0.6427720070386385,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-TGO",
             "algorithm": "MLP",
-            "internal_auc": 0.6220634069506351,
-            "auc_lcl": 0.5808865106635202,
+            "internal_auc": 0.6701045611448104,
+            "auc_lcl": 0.6289224113318677,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-TGO",
             "algorithm": "TabNet",
-            "internal_auc": 0.6157419819699051,
-            "auc_lcl": 0.5728421699590026,
+            "internal_auc": 0.641785917758638,
+            "auc_lcl": 0.6011546853052555,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BEN",
             "algorithm": "LR",
-            "internal_auc": 0.6733521055891005,
-            "auc_lcl": 0.6370326859710428,
+            "internal_auc": 0.6997861511069825,
+            "auc_lcl": 0.6623725663498081,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BEN",
             "algorithm": "RF",
-            "internal_auc": 0.6784883495897198,
-            "auc_lcl": 0.6446694866287774,
-            "floor_met": false,
+            "internal_auc": 0.7245006967022759,
+            "auc_lcl": 0.6908060412117958,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BEN",
             "algorithm": "SVM",
-            "internal_auc": 0.6396839681065181,
-            "auc_lcl": 0.6027192910681295,
+            "internal_auc": 0.5908257857253445,
+            "auc_lcl": 0.5477437788878394,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BEN",
             "algorithm": "NB",
-            "internal_auc": 0.558243342622697,
-            "auc_lcl": 0.5147784434696328,
+            "internal_auc": 0.6631860582133458,
+            "auc_lcl": 0.6253832074554386,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BEN",
             "algorithm": "GBM",
-            "internal_auc": 0.6759860272488001,
-            "auc_lcl": 0.6395309973939154,
-            "floor_met": false,
+            "internal_auc": 0.709967680755535,
+            "auc_lcl": 0.6738323564124511,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BEN",
             "algorithm": "XGBoost",
-            "internal_auc": 0.6940606130980028,
-            "auc_lcl": 0.6590045568471696,
-            "floor_met": false,
+            "internal_auc": 0.7228702198482737,
+            "auc_lcl": 0.6874515486018079,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BEN",
             "algorithm": "LightGBM",
-            "internal_auc": 0.6947805387830933,
-            "auc_lcl": 0.659972191442644,
-            "floor_met": false,
+            "internal_auc": 0.7263256696082985,
+            "auc_lcl": 0.691622128879121,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BEN",
             "algorithm": "MLP",
-            "internal_auc": 0.6576917866542809,
-            "auc_lcl": 0.6214336538190288,
-            "floor_met": false,
+            "internal_auc": 0.7131957346338442,
+            "auc_lcl": 0.6766573004324804,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-LOCO-BEN",
             "algorithm": "TabNet",
-            "internal_auc": 0.5808542344016101,
-            "auc_lcl": 0.5402287622655109,
+            "internal_auc": 0.672724105898746,
+            "auc_lcl": 0.6362991426207656,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-POST",
             "algorithm": "LR",
-            "internal_auc": 0.6771592740522738,
-            "auc_lcl": 0.6370502821571837,
-            "floor_met": false,
+            "internal_auc": 0.7052175741013244,
+            "auc_lcl": 0.6650889536139584,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-POST",
             "algorithm": "RF",
-            "internal_auc": 0.661101534580618,
-            "auc_lcl": 0.6210464033021454,
-            "floor_met": false,
+            "internal_auc": 0.7043416719220797,
+            "auc_lcl": 0.6651383842282942,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-POST",
             "algorithm": "SVM",
-            "internal_auc": 0.6310237544671011,
-            "auc_lcl": 0.5884621959723254,
+            "internal_auc": 0.5450942470744867,
+            "auc_lcl": 0.4968689656330972,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-POST",
             "algorithm": "NB",
-            "internal_auc": 0.5557732464438372,
-            "auc_lcl": 0.5081692183737034,
+            "internal_auc": 0.6661144979328708,
+            "auc_lcl": 0.6246563673109573,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-POST",
             "algorithm": "GBM",
-            "internal_auc": 0.6705626795599468,
-            "auc_lcl": 0.6294248948423244,
-            "floor_met": false,
+            "internal_auc": 0.7052175741013244,
+            "auc_lcl": 0.6651068734851964,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-POST",
             "algorithm": "XGBoost",
-            "internal_auc": 0.6661327166981992,
-            "auc_lcl": 0.6251018160474522,
-            "floor_met": false,
+            "internal_auc": 0.7065573540746969,
+            "auc_lcl": 0.6671071606379724,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-POST",
             "algorithm": "LightGBM",
-            "internal_auc": 0.6699138112255624,
-            "auc_lcl": 0.6288823669834888,
-            "floor_met": false,
+            "internal_auc": 0.7030551468012053,
+            "auc_lcl": 0.6632001356120719,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-POST",
             "algorithm": "MLP",
-            "internal_auc": 0.617722654333964,
-            "auc_lcl": 0.5744865262078935,
-            "floor_met": false,
+            "internal_auc": 0.7079728119963562,
+            "auc_lcl": 0.6680612142725361,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-POST",
             "algorithm": "TabNet",
-            "internal_auc": 0.5271697848784248,
-            "auc_lcl": 0.48232096337215685,
+            "internal_auc": 0.6813173568775839,
+            "auc_lcl": 0.6393659129792642,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-EARLY",
             "algorithm": "LR",
-            "internal_auc": 0.6320000746575086,
-            "auc_lcl": 0.5873679475328196,
-            "floor_met": false,
+            "internal_auc": 0.705261487924148,
+            "auc_lcl": 0.66329293623204,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-EARLY",
             "algorithm": "RF",
-            "internal_auc": 0.6506252566351861,
-            "auc_lcl": 0.6074457680213593,
+            "internal_auc": 0.6931875023330472,
+            "auc_lcl": 0.6504430276697861,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-EARLY",
             "algorithm": "SVM",
-            "internal_auc": 0.6089962297958117,
-            "auc_lcl": 0.5642987163119672,
+            "internal_auc": 0.5834185673224085,
+            "auc_lcl": 0.5324849836255429,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-EARLY",
             "algorithm": "NB",
-            "internal_auc": 0.5636081973944529,
-            "auc_lcl": 0.5130359449432469,
+            "internal_auc": 0.684012094516406,
+            "auc_lcl": 0.6417457968435123,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-EARLY",
             "algorithm": "GBM",
-            "internal_auc": 0.6457650528201874,
-            "auc_lcl": 0.6011526689131608,
+            "internal_auc": 0.6939490089215723,
+            "auc_lcl": 0.6525958313537323,
             "floor_met": false,
             "source": "F0"
           },
           {
             "dev_key": "DEV-EARLY",
             "algorithm": "XGBoost",
-            "internal_auc": 0.6588002538355295,
-            "auc_lcl": 0.6138209595584778,
-            "floor_met": false,
+            "internal_auc": 0.7050300496472433,
+            "auc_lcl": 0.6636471683322686,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-EARLY",
             "algorithm": "LightGBM",
-            "internal_auc": 0.6551065735936392,
-            "auc_lcl": 0.6101036680396495,
-            "floor_met": false,
+            "internal_auc": 0.7019690917914069,
+            "auc_lcl": 0.6609947554034141,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-EARLY",
             "algorithm": "MLP",
-            "internal_auc": 0.6203852327447833,
-            "auc_lcl": 0.5750099897738812,
-            "floor_met": false,
+            "internal_auc": 0.7064989361305013,
+            "auc_lcl": 0.6633192077910413,
+            "floor_met": true,
             "source": "F0"
           },
           {
             "dev_key": "DEV-EARLY",
             "algorithm": "TabNet",
-            "internal_auc": 0.620975027063347,
-            "auc_lcl": 0.5748490619368806,
+            "internal_auc": 0.6933965433573481,
+            "auc_lcl": 0.6520129103859204,
             "floor_met": false,
             "source": "F0"
           }
@@ -5594,9 +5594,9 @@
           {
             "stage": "training_run",
             "label": "Training runs",
-            "n": 13,
-            "seconds": 77015.598,
-            "last": "2027-01-01T19:00:24+00:00"
+            "n": 14,
+            "seconds": 101396.156,
+            "last": "2027-01-02T01:46:44+00:00"
           },
           {
             "stage": "tune_outer_fold",
@@ -5615,16 +5615,16 @@
           {
             "stage": "fit_final",
             "label": "Final fits",
-            "n": 121,
-            "seconds": 732.0159999999998,
-            "last": "2027-01-02T01:38:58+00:00"
+            "n": 126,
+            "seconds": 766.1099999999998,
+            "last": "2027-01-02T01:46:44+00:00"
           },
           {
             "stage": "gates_and_shift",
             "label": "Gates and shift diagnostics",
-            "n": 1,
-            "seconds": 207.123,
-            "last": "2026-12-31T23:26:16+00:00"
+            "n": 2,
+            "seconds": 273.429,
+            "last": "2027-01-02T01:47:51+00:00"
           },
           {
             "stage": "estimate_compute",
@@ -5839,7 +5839,7 @@
         "progress": {
           "folds_done": 525,
           "folds_total": 630,
-          "training_runs_done": 13,
+          "training_runs_done": 14,
           "training_runs_total": 7,
           "gates_sealed": 17,
           "gates_total": 17,
@@ -5948,7 +5948,7 @@
       "title": "viralai-study-1912"
     },
     {
-      "generated_utc": "2027-01-02T01:40:02+00:00",
+      "generated_utc": "2027-01-02T01:50:01+00:00",
       "study_dir": "/scratch/degninou/viralai-study-1011",
       "job": {
         "id": "21403434",
@@ -12082,7 +12082,7 @@
       "title": "viralai-study-1011"
     },
     {
-      "generated_utc": "2027-01-02T01:40:02+00:00",
+      "generated_utc": "2027-01-02T01:50:02+00:00",
       "study_dir": "/scratch/degninou/viralai-study-2710",
       "job": {
         "id": "21045118",
